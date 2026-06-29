@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Project Website</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#2c3e50;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav{
+            background:#34495e;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+        }
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:8px;
+            box-shadow:0 0 5px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#2c3e50;
+        }
+
+        footer{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:10px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DevOps Project Website</h1>
+    <p>Sample Website for Git Repository Setup and CI/CD Pipeline</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#repo">Repository Setup</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Home</h2>
+    <p>
+        Welcome to our DevOps project website. This project demonstrates
+        repository setup, CI/CD pipeline implementation, and deployment practices.
+    </p>
+</section>
+
+<section id="repo">
+    <h2>Repository Setup</h2>
+    <p>
+        The project repository is hosted on GitHub. Version control is used
+        to manage source code, track changes, and collaborate efficiently.
+    </p>
+
+    <ul>
+        <li>Create Git Repository</li>
+        <li>Clone Repository</li>
+        <li>Commit Changes</li>
+        <li>Push to Remote Repository</li>
+    </ul>
+</section>
+
+<section id="pipeline">
+    <h2>CI/CD Pipeline</h2>
+    <p>
+        The CI/CD pipeline automates building, testing, and deployment.
+    </p>
+
+    <ol>
+        <li>Developer pushes code to GitHub.</li>
+        <li>Pipeline triggers automatically.</li>
+        <li>Code is built and tested.</li>
+        <li>Application is deployed.</li>
+        <li>Deployment status is reported.</li>
+    </ol>
+</section>
+
+<section id="about">
+    <h2>About</h2>
+    <p>
+        This sample project is designed to demonstrate basic web development
+        and DevOps concepts including Git, GitHub, CI/CD, and deployment automation.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: admin@example.com</p>
+    <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 DevOps Project. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
